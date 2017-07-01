@@ -35,7 +35,10 @@ void HelloSprite::initialSetup()
 
     // Create dummy texture ("black-white checker desk")
     tm.add(vvv3d::makeDummyTexture(256, 256, 32), "coolimage");
-    // ....
+    // or you can do
+    // tm.add("mycoolimage.png", "coolimage");
+    // or just
+    // tm.add("mycoolimage.png");
 
     const vvv3d::Texture& t = tm.get("coolimage");
     sprite.setTexture(t); // Or "coolimiage" or "mycoolimage.png"
