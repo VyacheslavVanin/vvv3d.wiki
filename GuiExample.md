@@ -1,7 +1,7 @@
 # Gui Example
 
 File guiexample.cpp
-```
+```cpp
 #include <vvv3d/vvv3d.h>
 #include <vvv3d/vvv3dgui.h>
 

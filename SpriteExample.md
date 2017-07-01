@@ -1,7 +1,7 @@
 # Simple Sprite Example
 
 File spriteexample.cpp
-```
+```cpp
 #include <vvv3d/vvv3d.h>
 #include <vvv3d/std/sprites/sprite.h>
 

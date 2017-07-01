@@ -1,7 +1,7 @@
 # Minimal App Example
 
-File minapp.cpp 
-```
+File minapp.cpp
+```cpp
 #include <vvv3d/vvv3d.h>
 
 // Subclass

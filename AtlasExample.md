@@ -5,7 +5,7 @@ Atlas store several images on single texture. That can improve performance due
 to reduced texture switches.
 
 File atlasexample.cpp
-```
+```cpp
 #include <vvv3d/vvv3d.h>
 #include <vvv3d/std/sprites/sprite.h>
 
