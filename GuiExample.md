@@ -5,10 +5,10 @@ File guiexample.cpp
 #include <vvv3d/vvv3d.h>
 #include <vvv3d/vvv3dgui.h>
 
-class HelloWorld : public vvv3d::Engine
+class HelloGui : public vvv3d::Engine
 {
 public:
-    HelloWorld(int argc, char** argv, const char* wname = "Vvv3d Hello World");
+    HelloGui(int argc, char** argv, const char* wname = "Vvv3d Hello Gui");
 
     // Engine interface
 protected:
@@ -17,45 +17,41 @@ protected:
     void onResize(int x, int y) override;
 
 private:
-    // Add Gui layer
-    GuiLayer gui;
+    vvv3d::GuiLayer gui;
 };
 
-HelloWorld::HelloWorld(int argc, char** argv, const char* wname)
+HelloGui::HelloGui(int argc, char** argv, const char* wname)
     : Engine(argc, argv, wname), gui()
 {
     onResize(getViewportWidth(), getViewportHeight());
 }
 
-void HelloWorld::initialSetup()
+void HelloGui::initialSetup()
 {
-    // Add widgets
-    auto vl = new VerticalLayout();
+    auto vl = new vvv3d::VerticalLayout();
     vl->setExpandToFitContent(true);
-    auto panel = new Panel(vl,
-                           new ColorRectWidget(vvv3d::Color(0.1, 0.8, 0.6, 0.5)));
+    auto panel = new vvv3d::Panel(
+        vl, new vvv3d::ColorRectWidget(vvv3d::Color(0.1, 0.8, 0.6, 0.5)));
 
     panel->setPosition(20, 20);
     panel->setSize(300, 200);
 
-    auto* text = new TextWidget("Hello World!!!");
+    auto* text = new vvv3d::TextWidget("Hello World!!!");
     text->setSize(250, 5);
 
-    auto hl = new HorizontalLayout();
+    auto hl = new vvv3d::HorizontalLayout();
     hl->setPadding(10);
 
-    auto button1 = new ButtonText("Button 1");
-    button1->addOnClickAction([text]()
-                              {text->setText("Button 1 pressed");});
+    auto button1 = new vvv3d::ButtonText("Button 1");
+    button1->addOnClickAction([text]() { text->setText("Button 1 pressed"); });
 
-    auto button2 = new ButtonText("Button 2");
-    button2->addOnClickAction([text]()
-                              {text->setText("Button 2 pressed");});
+    auto button2 = new vvv3d::ButtonText("Button 2");
+    button2->addOnClickAction([text]() { text->setText("Button 2 pressed"); });
 
-    auto le = new LineEdit();
+    auto le = new vvv3d::LineEdit();
     le->setSize(250, 30);
-    le->addOnPressEnterAction([text](const std::string& str)
-                              {text->setText(str);});
+    le->addOnPressEnterAction(
+        [text](const std::string& str) { text->setText(str); });
 
     hl->addWidget(button1);
     hl->addWidget(button2);
@@ -67,24 +63,20 @@ void HelloWorld::initialSetup()
     gui.setVisible(true);
 }
 
-void HelloWorld::onDraw()
+void HelloGui::onDraw()
 {
-    // Draw gui
     gui.draw();
-
-    // Process input
     gui.processInputEvents(getInput());
 }
 
-void HelloWorld::onResize(int x, int y)
+void HelloGui::onResize(int x, int y)
 {
-    // Resize Gui layer on resize window
     gui.resize(x, y);
 }
 
 int main(int argc, char** argv)
 {
-    HelloWorld(argc, argv).run();
+    HelloGui(argc, argv).run();
 }
 ```
 
