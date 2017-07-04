@@ -25,7 +25,6 @@ private:
 HelloSprite::HelloSprite(int argc, char** argv, const char* wname)
     : Engine(argc, argv, wname), camera(), sprite()
 {
-    onResize(getViewportWidth(), getViewportHeight());
 }
 
 void HelloSprite::initialSetup()

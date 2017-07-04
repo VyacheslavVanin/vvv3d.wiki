@@ -22,9 +22,7 @@ private:
 
 HelloGui::HelloGui(int argc, char** argv, const char* wname)
     : Engine(argc, argv, wname), gui()
-{
-    onResize(getViewportWidth(), getViewportHeight());
-}
+{ }
 
 void HelloGui::initialSetup()
 {
