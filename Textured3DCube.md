@@ -118,8 +118,9 @@ static void initCubeShader()
 
     void main(void)
     {
-        gl_Position  = modelViewProjectionMatrix*vec4(va_position, 1);
-        out_position = gl_Position.xyz;
+        vec4 pos = vec4(va_position, 1);
+        gl_Position  = modelViewProjectionMatrix*pos;
+        out_position = (modelMatrix*pos).xyz;
         out_normal   = modelRotation * va_normal;
         out_texCoord = va_texCoord;
     }
@@ -140,7 +141,7 @@ static void initCubeShader()
 
     void main(void)
     {
-        float lightIntensity = 200;
+        float lightIntensity = 70;
         vec3 toLight = lightPos - out_position;
         lightIntensity *= dot( normalize( toLight ), out_normal);
         lightIntensity /= dot( toLight, toLight );
