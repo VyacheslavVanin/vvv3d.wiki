@@ -6,8 +6,8 @@ to reduced texture switches.
 
 File atlasexample.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
-#include <vvv3d/std/sprites/sprite.h>
+#include <vvv3d/vvv3d.hpp>
+#include <vvv3d/std/sprites/sprite.hpp>
 
 class HelloAtlas : public vvv3d::Engine
 {
@@ -78,5 +78,5 @@ int main(int argc, char** argv)
 
 Build
 ```
-g++ atlasexample.cpp -lvvv3d
+g++ atlasexample.cpp -lvvv3d -lvvvcfg
 ```

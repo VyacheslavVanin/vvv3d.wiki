@@ -2,8 +2,8 @@
 
 File guiexample.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
-#include <vvv3d/vvv3dgui.h>
+#include <vvv3d/vvv3d.hpp>
+#include <vvv3d/vvv3dgui.hpp>
 
 class HelloGui : public vvv3d::Engine
 {
@@ -80,5 +80,5 @@ int main(int argc, char** argv)
 
 Build
 ```
-g++ guiexample.cpp -lvvv3d
+g++ guiexample.cpp -lvvv3d -lvvvcfg
 ```

@@ -4,7 +4,7 @@ Very similar to simple 3d cube example.
 
 File textured3dcube.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
+#include <vvv3d/vvv3d.hpp>
 
 class TexturedCube : public vvv3d::Engine
 {
@@ -227,5 +227,5 @@ int main(int argc, char** argv)
 
 Build app:
 ```
-g++ textured3dcube.cpp -lvvv3d
+g++ textured3dcube.cpp -lvvv3d -lvvvcfg
 ```

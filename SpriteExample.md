@@ -2,8 +2,8 @@
 
 File spriteexample.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
-#include <vvv3d/std/sprites/sprite.h>
+#include <vvv3d/vvv3d.hpp>
+#include <vvv3d/std/sprites/sprite.hpp>
 
 class HelloSprite : public vvv3d::Engine
 {
@@ -68,5 +68,5 @@ int main(int argc, char** argv)
 
 Build
 ```
-g++ spriteexample.cpp -lvvv3d
+g++ spriteexample.cpp -lvvv3d -lvvvcfg
 ```

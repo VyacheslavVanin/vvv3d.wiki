@@ -2,7 +2,7 @@
 
 File minapp.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
+#include <vvv3d/vvv3d.hpp>
 
 // Subclass
 class HelloWorld : public vvv3d::Engine
@@ -35,5 +35,5 @@ int main(int argc, char** argv)
 
 Build app:
 ```
-g++ minapp.cpp -lvvv3d
+g++ minapp.cpp -lvvv3d -lvvvcfg
 ```

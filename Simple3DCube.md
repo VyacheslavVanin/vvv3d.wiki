@@ -2,7 +2,7 @@
 
 File simple3dcube.cpp
 ```cpp
-#include <vvv3d/vvv3d.h>
+#include <vvv3d/vvv3d.hpp>
 
 class HelloCube : public vvv3d::Engine
 {
@@ -165,5 +165,5 @@ int main(int argc, char** argv)
 
 Build app:
 ```
-g++ simple3dcube.cpp -lvvv3d
+g++ simple3dcube.cpp -lvvv3d -lvvvcfg
 ```
