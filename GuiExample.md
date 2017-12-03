@@ -96,3 +96,7 @@ Build
 ```
 g++ guiexample.cpp -lvvv3d -lvvvcfg
 ```
+
+Result:
+
+[[gui_example.png]]
