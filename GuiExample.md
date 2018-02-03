@@ -40,12 +40,12 @@ forms
     )";
     gui().load(markdown);
 
-    vvv3d::Actions<void()>::add(
+    vvv3d::addAction(
         "test", [this] { gui().setText("label1", "Button1 pressed"); });
-    vvv3d::Actions<void()>::add(
+    vvv3d::addAction(
         "test1", [this] { gui().setText("label1", "Button2 pressed"); });
-    vvv3d::Actions<void(const std::string&)>::add(
-        "on_enter", [this](const auto& text) {
+    vvv3d::addAction(
+        "on_enter", [this](const std::string& text) {
             gui().setText("label1", text);
             gui().setText("le", "");
         });
@@ -58,6 +58,10 @@ Build
 ```
 g++ guiexample.cpp -lvvv3d -lvvvcfg
 ```
+
+Result:
+
+[[declarative_gui.png]]
 
 ## Manual way
 File guiexample.cpp
@@ -128,4 +132,4 @@ g++ guiexample.cpp -lvvv3d -lvvvcfg
 
 Result:
 
-[[gui_example.png]]
+[[oldschool_api.png]]
