@@ -26,7 +26,7 @@ HelloGui::HelloGui(int argc, char** argv, const char* wname)
 void HelloGui::initialSetup()
 {
     auto markdown = R"(
-forms
+gui
     view type="panel" pos=[300, 20] color="1177DD"
         title type="label" text="Declarative Demo" font="bold"
         label1 type="label" text="Label demo"
